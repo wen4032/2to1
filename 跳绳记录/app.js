@@ -915,8 +915,9 @@ PAGES.more = function (c) {
     '<a class="switch-app" href="../index.html"><b>总入口</b><i>温笑体育课堂</i></a>' +
     '<a class="switch-app" href="../国标体测/index.html"><b>国标体测</b><i>体测评分</i></a>' +
     '<a class="switch-app" href="../田径队/index.html"><b>田径队</b><i>训练记录</i></a>' +
+    '<a class="switch-app" href="../basketball/index.html"><b>篮球记录</b><i>比赛统计</i></a>' +
     '</div>' +
-    '<div class="hint" style="margin-top:8px">三套软件各自独立保存数据，切换不会互相覆盖。</div>' +
+    '<div class="hint" style="margin-top:8px">四套软件各自独立保存数据，切换不会互相覆盖。</div>' +
     '</div>' +
     '<div class="card">' +
     '<div class="card-t">导出</div>' +

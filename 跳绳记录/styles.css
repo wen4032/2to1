@@ -45,7 +45,7 @@ input,select,textarea{font-family:inherit;font-size:16px}
 .hint{color:var(--hint);font-size:12px}
 /* ---------- 软件切换（并入 2to1 后新增） ---------- */
 .switch-card{border-color:#D8E4F5;background:linear-gradient(180deg,#fff 0%,#F7FAFF 100%)}
-.switch-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.switch-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
 .switch-app{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:66px;padding:9px 5px;border:1px solid #D8E1EF;border-radius:12px;background:#fff;color:#334155;text-decoration:none;touch-action:manipulation}
 .switch-app b{font-size:13.5px;line-height:1.2;font-weight:600}
 .switch-app i{font-style:normal;font-size:11px;color:var(--hint)}
