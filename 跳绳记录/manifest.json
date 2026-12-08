@@ -1,0 +1,17 @@
+{
+  "name": "跳绳记录",
+  "short_name": "跳绳记录",
+  "description": "体育课一分钟跳绳成绩记录：全班统测、单人计时计数、按天存档、总表汇总、导出 Excel",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f2f4f6",
+  "theme_color": "#185FA5",
+  "lang": "zh-CN",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

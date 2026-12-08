@@ -22,6 +22,7 @@ body{background:#EEF1F5;color:#111827;display:flex;justify-content:center;min-he
 .app-icon{flex:0 0 54px;width:54px;height:54px;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:700}
 .app-icon.blue{background:#E8EFFD;color:#1D4ED8}
 .app-icon.green{background:#E8F8EF;color:#15803D}
+.app-icon.orange{background:#FFF1E6;color:#EA580C}
 .app-main{flex:1;min-width:0}
 .app-main b{display:block;font-size:18px;line-height:1.3;margin-bottom:4px}
 .app-main i{display:block;font-style:normal;font-size:12.5px;line-height:1.5;color:#6B7280}
@@ -36,7 +37,7 @@ body{background:#EEF1F5;color:#111827;display:flex;justify-content:center;min-he
   <div class="brand">
     <div class="dot">体</div>
     <h1>温笑体育课堂</h1>
-    <p>一个入口，两套独立记录工具</p>
+    <p>一个入口，三套独立记录工具</p>
   </div>
 
   <div class="switch-title"><b>选择软件</b><span>切换后数据互不影响</span></div>
@@ -51,9 +52,14 @@ body{background:#EEF1F5;color:#111827;display:flex;justify-content:center;min-he
       <span class="app-main"><b>田径队</b><i>50/60/100/200/400/800/1500米、立定跳远、引体向上、平板支撑</i></span>
       <span class="app-arrow">›</span>
     </a>
+    <a class="app-card" href="跳绳记录/index.html">
+      <span class="app-icon orange">绳</span>
+      <span class="app-main"><b>跳绳记录</b><i>15/30/60秒全班统测、单人计时、按天存档、总表与 Excel 导出</i></span>
+      <span class="app-arrow">›</span>
+    </a>
   </div>
 
-  <p class="note"><b>为什么没做成一个程序？</b><br>两套软件的名单、成绩和评分规则不同。现在入口合并，但数据各自保存，切换时不会把国标体测的成绩带进田径队，也不会互相覆盖。本页是统一入口，田径队首页也留有“软件切换”和“返回总入口”。</p>
+  <p class="note"><b>为什么没做成一个程序？</b><br>三套软件的名单、成绩和评分规则不同。现在入口合并，但数据各自保存，切换时不会把成绩带到另一套软件里，也不会互相覆盖。本页是统一入口，三套软件首页都留有“软件切换”和“返回总入口”。</p>
 </main>
 </body>
 </html>

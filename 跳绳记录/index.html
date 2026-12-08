@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html data-page-node-id="wqbZHTMndKkTVtxWFMsabj" lang="zh-CN">
+<head data-page-node-id="3YQUEc2RY8kwgaYf1ozr4h">
+<meta data-page-node-id="BbyLDntmYIFBvghzMVAm1e" charset="utf-8">
+<meta data-page-node-id="jJLWfu4hvQZUDwnPqEbdGE" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover" name="viewport">
+<meta data-page-node-id="Lm34i6KKkTZfd0m2fP4xEx" content="#185FA5" name="theme-color">
+<meta data-page-node-id="xLH5GGbXr57top12hmmy6R" content="yes" name="apple-mobile-web-app-capable">
+<meta data-page-node-id="2I1O1QNFJWBxTPSjz6PO06" content="default" name="apple-mobile-web-app-status-bar-style">
+<meta data-page-node-id="dHaYmHgYFlNZrWAEhilqr9" content="跳绳记录" name="apple-mobile-web-app-title">
+<title data-page-node-id="KwM2b88vjPMtbba4Hcjrbz" data-pnid-children="8VRh4bDdLO1BXABkzO6Sg6">跳绳记录</title>
+<link data-page-node-id="KDWw2nZMdwnw7bq55miBGx" href="manifest.json" rel="manifest">
+<link data-page-node-id="kS1oUBmcWd6GlGqcmzt2oe" href="icon-192.png" rel="apple-touch-icon">
+<link data-page-node-id="oWMRd2SWzbIn1axWCxy9bP" href="styles.css" rel="stylesheet">
+</head>
+<body data-page-node-id="ZbkzHdra4poEEzQ11XJNxH">
+<div data-page-node-id="Ks8Q1kaGeudbw0UZuXaKnm" class="app">
+  <header data-page-node-id="mgWwVU1oHflggzY91wRWOy" class="topbar">
+    <div data-page-node-id="xYPmaCcMutPlsi96oN6RFB" class="brand">
+      <span data-page-node-id="kxJA4UJxcZ6to3sFKOvSup" class="brand-name"><!--pnid:hTBevhjyImcO6MQL0ILVi6-->跳绳记录</span>
+      <span data-page-node-id="8ShePGfQcO7xiwUcMvRnPL" class="brand-sub" id="schoolName"><!--pnid:QdrmfXx1Kkta4QdSiX23cz-->南头镇初级中学</span>
+    </div>
+    <button data-page-node-id="f9sdJNn4nK07LwLPeywgbL" class="date-chip" id="dateChip" type="button"><!--pnid:ZTT2uTA8CSA5EWfs14gUWj-->—</button>
+  </header>
+
+  <main data-page-node-id="4oI8aZA3TboFf6z3ErWx7j" class="view" id="view"></main>
+
+  <nav data-page-node-id="vyYDQXP6r4FnrNzTh8iJCp" class="tabbar" id="tabbar">
+    <button data-page-node-id="ZWE6oFRgzO3bZ6D95Yqo8z" class="tab active" data-page="roster" type="button"><span data-page-node-id="8Zo35L8Fd3DWznvapbkDfi" class="ti"><!--pnid:7pDI7J7RLpjSs0eZBxAgzj-->名</span><span data-page-node-id="WVEPAXdJNPDIlgxzEKp3vY"><!--pnid:eB8iIuhVbdP3C9cW6xcrFK-->名单</span></button>
+    <button data-page-node-id="6bDhWinuzehn8GoiozHSoL" class="tab" data-page="test" type="button"><span data-page-node-id="XJ41yimml4SV3iq0BatB7Y" class="ti"><!--pnid:Y9uRWPVIFdP22vzArbWbbo-->测</span><span data-page-node-id="PBFd1IRscuUAA2fFQ9P3ns"><!--pnid:hrns734ABDTDBYd5ye1cck-->测试</span></button>
+    <button data-page-node-id="GkTjq6upItsyPDlAzQ23hw" class="tab" data-page="score" type="button"><span data-page-node-id="95bNhgL69hNIY6hzrR1w17" class="ti"><!--pnid:UdzEX92fo7YwrnkbXgB38g-->绩</span><span data-page-node-id="TPL9n1ap0BNEC9DFsrmbYU"><!--pnid:ZBzDuXE1MU4bLkevsGQL0N-->成绩</span></button>
+    <button data-page-node-id="3wUUL9niEmDPnNGZECFGXD" class="tab" data-page="more" type="button"><span data-page-node-id="14Hqq6pbmgFWdWsi2leLsL" class="ti"><!--pnid:oGeMTpP70o5Y4uKYksuX11-->设</span><span data-page-node-id="e7qRxV0vbR45pr3MPJYecx"><!--pnid:IbafNzW1Qru1QyZeoWwuPU-->更多</span></button>
+  </nav>
+</div>
+
+<div data-page-node-id="QkxobRg7hqK9I8DTti1mAZ" id="modalRoot"></div>
+<div data-page-node-id="4KwpopVIQMXVlj2rjCR2s4" aria-live="polite" class="toast" id="toast" role="status"></div>
+
+<input data-page-node-id="n7cBI8X2NNNl7TNvgyHvIN" accept=".xlsx,.xls,.csv,text/csv" hidden id="fileInput" type="file">
+<input data-page-node-id="Frha8IO4DRnO2AlweRmgri" accept=".json,application/json" hidden id="backupInput" type="file">
+
+<script data-page-node-id="3eh9JkeeNuMPin3zrWH70L" src="vendor/xlsx.full.min.js"></script>
+<script data-page-node-id="VxxVXFjtg2UiNPqvOfCpFS" src="core.js"></script>
+<script data-page-node-id="7lRga9OLL1DuhjGmsNCobZ" src="app.js"></script>
+</body>
+</html>

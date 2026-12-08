@@ -30,9 +30,9 @@ body {
 .projbar { display: none !important; }
 .projbar::-webkit-scrollbar { display: none; }
 
-/* 软件切换：两套程序共用一个入口，数据仍各自独立 */
+/* 软件切换：三套程序共用一个入口，数据仍各自独立 */
 .switch-card { border-color: #DCE6F7; background: linear-gradient(180deg, #FFFFFF 0%, #F7FAFF 100%); }
-.switch-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.switch-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
 .switch-app {
   display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px;
   min-height: 68px; padding: 10px 8px; border: 1px solid #D8E1EF; border-radius: 12px;
