@@ -1,5 +1,26 @@
 'use strict';
 
+/* ===== 防双击缩放：iOS Safari / 微信内置浏览器双击屏幕会放大，这里统一拦掉 =====
+   计数走 pointerdown，下面只拦「缩放手势」和「双击默认行为」，不影响点一下记一个。
+   CSS 的 touch-action 在 iOS 上支持不完整，必须用 JS 兜底。 ===== */
+(function () {
+  // iOS Safari 捏合缩放
+  ['gesturestart', 'gesturechange', 'gestureend'].forEach(function (t) {
+    document.addEventListener(t, function (e) { e.preventDefault(); }, { passive: false });
+  });
+  // 双击缩放：两次抬手间隔 < 350ms 视为双击，阻止浏览器放大
+  var lastEnd = 0;
+  document.addEventListener('touchend', function (e) {
+    var now = Date.now();
+    var dbl = (now - lastEnd < 350 && e.touches.length === 0);
+    lastEnd = now;
+    if (dbl) { try { e.preventDefault(); } catch (x) {} }
+  }, { passive: false });
+  // DOM 双击事件兜底
+  document.addEventListener('dblclick', function (e) { e.preventDefault(); }, { passive: false });
+})();
+
+
 /* =====================================================================
    跳绳记录 · 页面与流程
    ===================================================================== */
