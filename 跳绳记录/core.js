@@ -111,9 +111,9 @@ function numOf(no) {
 }
 function sortedStudents(c) {
   return c.students.slice().sort(function (a, b) {
-    var d = numOf(a.no) - numOf(b.no);
-    if (d) return d;
-    return String(a.name).localeCompare(String(b.name), 'zh');
+    var t = String(a.name).localeCompare(String(b.name), 'zh');
+    if (t) return t;
+    return numOf(a.no) - numOf(b.no);
   });
 }
 function findStudent(cid, sid) {
