@@ -102,15 +102,13 @@
   function exportCurrentRank() {
     var state = currentState();
     if (!state) return toast('还没有可导出的成绩');
-    var rows = roundRows(state);
-    var label = '第' + state.round + '轮';
-    if (!rows.length) {
-      rows = bestRows(state);
-      label = '最好成绩';
-    }
+    var mode = byId('rankMode');
+    var isRound = mode && mode.value === 'round';
+    var rows = isRound ? roundRows(state) : bestRows(state);
+    var label = isRound ? '第' + state.round + '轮' : '最好成绩';
     if (!rows.length) return toast('还没有可导出的成绩');
 
-    rows = window.Projects.rankRows(state.projectId, rows);
+    rows = window.Projects.rankByGender(state.projectId, rows);
     var lines = ['名次,学号,姓名,性别,' + csvCell(state.project.name) + ',备注'];
     rows.forEach(function (row) {
       lines.push([
@@ -134,7 +132,8 @@
     var lines = [header.map(csvCell).join(',')];
     var students = (state.cls.students || []).slice().sort(function (a, b) {
       if (a.gender !== b.gender) return a.gender === '男' ? -1 : 1;
-      return String(a.no || '').localeCompare(String(b.no || ''), 'zh', { numeric: true });
+      return String(a.name || '').localeCompare(String(b.name || ''), 'zh') ||
+        String(a.no || '').localeCompare(String(b.no || ''), 'zh', { numeric: true });
     });
     if (!students.length) return toast('这个班的名单是空的');
 

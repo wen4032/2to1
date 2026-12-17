@@ -1,8 +1,8 @@
 /* sw.js - 静态资源秒开；页面在线取新版，断网回退缓存 */
-var CACHE = 'wensmile-track-v122';
+var CACHE = 'wensmile-track-v20261217-1240';
 var SHARECODE = 'CHZSSC6P7N';
 var Q = '?sharecode=' + SHARECODE;
-var V = '?v=122&sharecode=' + SHARECODE;
+var V = '?v=20261217-1240&sharecode=' + SHARECODE;
 
 var ASSETS = [
   './index.html' + V,
@@ -38,7 +38,7 @@ self.addEventListener('activate', function (e) {
   e.waitUntil(
     caches.keys().then(function (keys) {
       return Promise.all(keys.map(function (k) {
-        return k === CACHE ? null : caches.delete(k);
+        return k !== CACHE && k.indexOf('wensmile-track-') === 0 ? caches.delete(k) : null;
       }));
     }).then(function () { return self.clients.claim(); })
   );

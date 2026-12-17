@@ -22,7 +22,7 @@
 html.no-splash #splash{display:none!important}
 </style>
 <script>try{var force=location.search.indexOf('splash=1')>-1;if(!force&&localStorage.getItem('pe_splash_day')===new Date().toDateString()){document.documentElement.className+=' no-splash';}}catch(e){}</script>
-<link rel="stylesheet" href="styles.css?v=110&sharecode=CHZSSC6P7N">
+<link rel="stylesheet" href="styles.css?v=20261217-1240&sharecode=CHZSSC6P7N">
 </head>
 <body data-tab="home">
 <div id="splash" aria-label="温笑体测记分欢迎你">
@@ -180,6 +180,8 @@ html.no-splash #splash{display:none!important}
       </div>
       <div class="card">
         <div class="card-h"><span id="rankTitle">本轮排名</span><span class="sub" id="rankSub"></span></div>
+        <div class="selrow"><label class="pick-lb">排名范围<select id="rankMode" class="pick-sel"><option value="best">每人最好成绩</option><option value="round">当前轮成绩</option></select></label></div>
+        <p class="tip">点同学右侧「删除」，确认后只删除该条记录。其余成绩保留，最好成绩、排名和总表自动更新；没有剩余有效成绩时显示未测。</p>
         <div class="tbl" id="rankList"></div>
       </div>
       <div class="card">
@@ -314,11 +316,11 @@ html.no-splash #splash{display:none!important}
 
 <div class="toast" id="toast"></div>
 
-<script src="config.js?v=110&sharecode=CHZSSC6P7N"></script>
+<script src="config.js?v=20261217-1240&sharecode=CHZSSC6P7N"></script>
 <script src="vendor/workbuddy-cloud-sdk.js?sharecode=CHZSSC6P7N"></script>
-<script src="local-auth.js?v=110&sharecode=CHZSSC6P7N"></script>
-<script src="projects.js?v=110&sharecode=CHZSSC6P7N"></script>
-<script src="quota.js?v=110&sharecode=CHZSSC6P7N"></script>
+<script src="local-auth.js?v=20261217-1240&sharecode=CHZSSC6P7N"></script>
+<script src="projects.js?v=20261217-1240&sharecode=CHZSSC6P7N"></script>
+<script src="quota.js?v=20261217-1240&sharecode=CHZSSC6P7N"></script>
 <script>
 (function () {
   var pending = null;
@@ -348,7 +350,7 @@ html.no-splash #splash{display:none!important}
   else setTimeout(warm, 3000);
 })();
 </script>
-<script src="app.js?v=110&sharecode=CHZSSC6P7N"></script>
+<script src="app.js?v=20261217-1240&sharecode=CHZSSC6P7N"></script>
 <script>
 (function () {
   if (!('serviceWorker' in navigator)) return;
@@ -363,7 +365,7 @@ html.no-splash #splash{display:none!important}
     });
   }
   window.addEventListener('load', function () {
-    navigator.serviceWorker.register('sw.js?v=110', { updateViaCache: 'none' }).then(function (reg) {
+    navigator.serviceWorker.register('sw.js?v=20261217-1240', { updateViaCache: 'none' }).then(function (reg) {
       var update = function () { try { reg.update().catch(function () {}); } catch (e) {} };
       update();
       setInterval(update, 300000);
